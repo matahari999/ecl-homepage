@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="여러 상품 카드와 체크리스트, 국화를 표현한 일러스트">
+<style>
+  .t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  @keyframes tick{0%,30%{opacity:0}45%,100%{opacity:1}}
+  @keyframes glow{0%,100%{opacity:.25}50%{opacity:.6}}
+  .c1{animation:float 6s ease-in-out infinite}
+  .c2{animation:float 6s ease-in-out infinite;animation-delay:1.5s}
+  .c3{animation:float 6s ease-in-out infinite;animation-delay:3s}
+  .k{animation:tick 6s ease-in-out infinite}
+  .halo{animation:glow 7s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101838"/><stop offset="1" stop-color="#2c2457"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle class="halo" cx="1040" cy="120" r="170" fill="#3b3f80"/>
+<text x="70" y="100" class="t" font-size="28" font-weight="700" fill="#fcd34d">2026년 11월 상조 업계 소식</text>
+<text x="70" y="172" class="t" font-size="58" font-weight="900" fill="#ffffff">상조 가입 전 확인 5가지</text>
+<text x="70" y="228" class="t" font-size="27" fill="#cbd5e1">구독형 · 전환형 · 후불제 신상품 경쟁</text>
+<!-- product cards -->
+<g class="c1"><rect x="80" y="320" width="190" height="230" rx="18" fill="#e9e3d3"/>
+<rect x="105" y="350" width="140" height="22" rx="6" fill="#8b7f66"/><rect x="105" y="390" width="110" height="14" rx="5" fill="#b9b09a"/><rect x="105" y="416" width="125" height="14" rx="5" fill="#b9b09a"/>
+<text x="175" y="515" text-anchor="middle" class="t" font-size="26" font-weight="700" fill="#3b3366">구독형</text></g>
+<g class="c2"><rect x="300" y="320" width="190" height="230" rx="18" fill="#d9e2f3"/>
+<rect x="325" y="350" width="140" height="22" rx="6" fill="#5b6b9a"/><rect x="325" y="390" width="110" height="14" rx="5" fill="#9fb0d6"/><rect x="325" y="416" width="125" height="14" rx="5" fill="#9fb0d6"/>
+<text x="395" y="515" text-anchor="middle" class="t" font-size="26" font-weight="700" fill="#3b3366">전환형</text></g>
+<g class="c3"><rect x="520" y="320" width="190" height="230" rx="18" fill="#f6e7b8"/>
+<rect x="545" y="350" width="140" height="22" rx="6" fill="#a8842c"/><rect x="545" y="390" width="110" height="14" rx="5" fill="#d8bf74"/><rect x="545" y="416" width="125" height="14" rx="5" fill="#d8bf74"/>
+<text x="615" y="515" text-anchor="middle" class="t" font-size="26" font-weight="700" fill="#3b3366">후불제</text></g>
+<!-- checklist -->
+<g transform="translate(790 300)">
+<rect x="0" y="0" width="300" height="270" rx="18" fill="#f8f4e8"/>
+<rect x="110" y="-14" width="80" height="28" rx="8" fill="#c7bfa8"/>
+<g class="t" font-size="22" fill="#334155">
+<rect x="30" y="45" width="26" height="26" rx="5" fill="none" stroke="#64748b" stroke-width="3"/><text x="72" y="67">등록·영업 상태</text>
+<rect x="30" y="95" width="26" height="26" rx="5" fill="none" stroke="#64748b" stroke-width="3"/><text x="72" y="117">선수금 보전</text>
+<rect x="30" y="145" width="26" height="26" rx="5" fill="none" stroke="#64748b" stroke-width="3"/><text x="72" y="167">장례 포함 내역</text>
+<rect x="30" y="195" width="26" height="26" rx="5" fill="none" stroke="#64748b" stroke-width="3"/><text x="72" y="217">해지·정산 조건</text>
+</g>
+<g class="k" fill="none" stroke="#15803d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 58 l7 8 l13 -16"/><path d="M35 108 l7 8 l13 -16" style="animation-delay:.8s"/><path d="M35 158 l7 8 l13 -16"/><path d="M35 208 l7 8 l13 -16"/>
+</g>
+</g>
+<!-- chrysanthemum -->
+<g transform="translate(1135 560)">
+<g fill="#fde68a"><ellipse cx="0" cy="-26" rx="9" ry="20"/><ellipse cx="0" cy="26" rx="9" ry="20"/><ellipse cx="-26" cy="0" rx="20" ry="9"/><ellipse cx="26" cy="0" rx="20" ry="9"/>
+<ellipse cx="-18" cy="-18" rx="9" ry="20" transform="rotate(-45 -18 -18)"/><ellipse cx="18" cy="18" rx="9" ry="20" transform="rotate(-45 18 18)"/><ellipse cx="18" cy="-18" rx="9" ry="20" transform="rotate(45 18 -18)"/><ellipse cx="-18" cy="18" rx="9" ry="20" transform="rotate(45 -18 18)"/></g>
+<circle r="11" fill="#f59e0b"/>
+</g>
+</svg>

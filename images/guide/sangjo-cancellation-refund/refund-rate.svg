@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-label="공정위 고시 예시 납입 회차별 해약환급률">
+<style>
+  .t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  @keyframes grow{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+  @keyframes fade{0%{opacity:0}100%{opacity:1}}
+  .b{transform-box:fill-box;transform-origin:left;animation:grow 1.8s ease-out both}
+  .d1{animation-delay:.3s}.d2{animation-delay:.7s}.d3{animation-delay:1.1s}.d4{animation-delay:1.5s}
+  .v{opacity:0;animation:fade 1s ease-out 2.4s forwards}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.v{opacity:1}}
+</style>
+<rect width="1200" height="680" fill="#141c3d"/>
+<text x="600" y="66" text-anchor="middle" class="t" font-size="34" font-weight="900" fill="#ffffff">납입 회차별 해약환급률 (공정위 고시 예시)</text>
+<text x="600" y="108" text-anchor="middle" class="t" font-size="21" fill="#cbd5e1">월 3만원 × 120회 상품, 관리비 5%·모집수당 10% 가정</text>
+<g class="t">
+<text x="80" y="190" font-size="26" font-weight="700" fill="#ffffff">1~9회</text>
+<rect x="250" y="160" width="700" height="44" rx="8" fill="#243066"/>
+<text x="975" y="192" font-size="26" font-weight="900" fill="#fcd34d" class="v">0원</text>
+
+<text x="80" y="290" font-size="26" font-weight="700" fill="#ffffff">10회</text>
+<rect x="250" y="260" width="700" height="44" rx="8" fill="#243066"/>
+<rect x="250" y="260" width="18" height="44" rx="6" fill="#94a3b8" class="b d1"/>
+<text x="975" y="292" font-size="26" font-weight="900" fill="#fcd34d" class="v">2.5%</text>
+
+<text x="80" y="390" font-size="26" font-weight="700" fill="#ffffff">11회</text>
+<rect x="250" y="360" width="700" height="44" rx="8" fill="#243066"/>
+<rect x="250" y="360" width="75" height="44" rx="6" fill="#a5b4fc" class="b d2"/>
+<text x="975" y="392" font-size="26" font-weight="900" fill="#fcd34d" class="v">10.7%</text>
+
+<text x="80" y="490" font-size="26" font-weight="700" fill="#ffffff">60회</text>
+<rect x="250" y="460" width="700" height="44" rx="8" fill="#243066"/>
+<rect x="250" y="460" width="542" height="44" rx="6" fill="#fcd34d" class="b d3"/>
+<text x="975" y="492" font-size="26" font-weight="900" fill="#fcd34d" class="v">77.5%</text>
+
+<text x="80" y="590" font-size="26" font-weight="700" fill="#ffffff">120회</text>
+<rect x="250" y="560" width="700" height="44" rx="8" fill="#243066"/>
+<rect x="250" y="560" width="595" height="44" rx="6" fill="#fde68a" class="b d4"/>
+<text x="975" y="592" font-size="26" font-weight="900" fill="#fcd34d" class="v">85.0%</text>
+</g>
+<text x="600" y="652" text-anchor="middle" class="t" font-size="19" fill="#94a3b8">실제 금액은 계약 시기·상품 구조에 따라 다릅니다</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="봉안당 안치단과 국화, 계약서 돋보기를 표현한 남색 배경 일러스트">
+<style>
+  .t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  @keyframes glow{0%,100%{opacity:.25}50%{opacity:.6}}
+  @keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+  @keyframes scan{0%,100%{transform:translate(0,0)}50%{transform:translate(-26px,18px)}}
+  .halo{animation:glow 6s ease-in-out infinite}
+  .flower{transform-box:fill-box;transform-origin:50% 100%;animation:sway 7s ease-in-out infinite}
+  .lens{animation:scan 8s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1736"/><stop offset="1" stop-color="#2b2559"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle class="halo" cx="930" cy="330" r="230" fill="#3b3f7a"/>
+<text x="70" y="105" class="t" font-size="28" font-weight="700" fill="#fcd34d">2026년 12월 한국소비자원 조사</text>
+<text x="70" y="180" class="t" font-size="56" font-weight="900" fill="#ffffff">봉안당 약관, 환급부터 확인</text>
+<text x="70" y="238" class="t" font-size="27" fill="#cbd5e1">사설 10곳 모두 불리한 약관 · 계약 전 확인 5가지</text>
+<!-- stat chips -->
+<g class="t">
+  <rect x="70" y="300" width="230" height="120" rx="16" fill="#1e2752" stroke="#475089" stroke-width="2"/>
+  <text x="185" y="355" text-anchor="middle" font-size="44" font-weight="900" fill="#fde68a">9 / 10</text>
+  <text x="185" y="395" text-anchor="middle" font-size="20" fill="#cbd5e1">사설 환급 미흡</text>
+  <rect x="325" y="300" width="230" height="120" rx="16" fill="#1e2752" stroke="#475089" stroke-width="2"/>
+  <text x="440" y="355" text-anchor="middle" font-size="44" font-weight="900" fill="#fde68a">8 / 17</text>
+  <text x="440" y="395" text-anchor="middle" font-size="20" fill="#cbd5e1">공설 규정 미흡</text>
+  <rect x="70" y="445" width="485" height="110" rx="16" fill="#1e2752" stroke="#475089" stroke-width="2"/>
+  <text x="312" y="497" text-anchor="middle" font-size="30" font-weight="800" fill="#ffffff">첫 안치 비용 약 9배 차이</text>
+  <text x="312" y="533" text-anchor="middle" font-size="20" fill="#cbd5e1">공설 약 49만원 · 사설 약 448만원 (평균)</text>
+</g>
+<!-- columbarium -->
+<g transform="translate(720 190)">
+  <rect x="0" y="0" width="380" height="300" rx="10" fill="#e9e3d3"/>
+  <g fill="#c7bfa8">
+    <rect x="20" y="20" width="100" height="78" rx="6"/><rect x="140" y="20" width="100" height="78" rx="6"/><rect x="260" y="20" width="100" height="78" rx="6"/>
+    <rect x="20" y="111" width="100" height="78" rx="6"/><rect x="140" y="111" width="100" height="78" rx="6" fill="#b8ae94"/><rect x="260" y="111" width="100" height="78" rx="6"/>
+    <rect x="20" y="202" width="100" height="78" rx="6"/><rect x="140" y="202" width="100" height="78" rx="6"/><rect x="260" y="202" width="100" height="78" rx="6"/>
+  </g>
+  <g transform="translate(190 150)"><g class="flower">
+    <line x1="0" y1="0" x2="0" y2="-30" stroke="#4d7c0f" stroke-width="3"/>
+    <circle cx="0" cy="-36" r="12" fill="#fef3c7"/><circle cx="0" cy="-36" r="5" fill="#fbbf24"/>
+  </g></g>
+</g>
+<!-- document + lens -->
+<g transform="translate(980 400)">
+  <rect x="0" y="0" width="150" height="190" rx="10" fill="#f8fafc"/>
+  <g fill="#94a3b8"><rect x="20" y="28" width="110" height="9" rx="4"/><rect x="20" y="52" width="90" height="9" rx="4"/><rect x="20" y="76" width="110" height="9" rx="4"/><rect x="20" y="100" width="70" height="9" rx="4"/><rect x="20" y="124" width="100" height="9" rx="4"/></g>
+  <g class="lens"><circle cx="70" cy="120" r="42" fill="#fde68a" fill-opacity=".25" stroke="#fcd34d" stroke-width="9"/><line x1="100" y1="150" x2="140" y2="190" stroke="#fcd34d" stroke-width="13" stroke-linecap="round"/></g>
+</g>
+</svg>

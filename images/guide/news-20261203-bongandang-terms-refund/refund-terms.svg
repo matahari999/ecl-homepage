@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="한국소비자원 봉안시설 조사 결과: 약관 문제 유형별 시설 수와 공설·사설 첫 안치 비용 비교">
+<style>
+  .t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  @keyframes grow{0%{transform:scaleX(.1)}100%{transform:scaleX(1)}}
+  @keyframes rise{0%{transform:scaleY(.1)}100%{transform:scaleY(1)}}
+  .bar{transform-box:fill-box;transform-origin:0 50%;animation:grow 3.5s ease-out both}
+  .col{transform-box:fill-box;transform-origin:50% 100%;animation:rise 3.5s ease-out both}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="700" fill="#141c3d"/>
+<text x="60" y="70" class="t" font-size="34" font-weight="900" fill="#ffffff">사설 봉안시설 10곳 약관에서 나온 문제</text>
+<text x="60" y="108" class="t" font-size="21" fill="#94a3b8">한국소비자원 2026년 12월 2일 발표 · 10곳 중 해당 시설 수</text>
+<g class="t" font-size="22" fill="#e2e8f0">
+  <text x="60" y="175">중도 해지 때 환급 없음·기준보다 적게</text>
+  <rect class="bar" x="520" y="150" width="540" height="36" rx="6" fill="#fcd34d"/>
+  <text x="1075" y="177" font-weight="800" fill="#fde68a">9곳</text>
+  <text x="60" y="245">관리비 미납 시 최고(독촉) 없이 해지</text>
+  <rect class="bar" x="520" y="220" width="300" height="36" rx="6" fill="#a5b4fc" style="animation-delay:.3s"/>
+  <text x="835" y="247" font-weight="800" fill="#c7d2fe">5곳</text>
+  <text x="60" y="315">시설 훼손 책임 면제·수리비 전가</text>
+  <rect class="bar" x="520" y="290" width="300" height="36" rx="6" fill="#a5b4fc" style="animation-delay:.6s"/>
+  <text x="835" y="317" font-weight="800" fill="#c7d2fe">5곳</text>
+  <text x="60" y="385">시설 구조·석물 조건 일방 변경</text>
+  <rect class="bar" x="520" y="360" width="120" height="36" rx="6" fill="#a5b4fc" style="animation-delay:.9s"/>
+  <text x="655" y="387" font-weight="800" fill="#c7d2fe">2곳</text>
+</g>
+<line x1="60" y1="440" x2="1140" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="60" y="490" class="t" font-size="28" font-weight="800" fill="#ffffff">개인 봉안당 첫 안치 비용 평균</text>
+<text x="60" y="525" class="t" font-size="20" fill="#94a3b8">전국 300곳 조사</text>
+<g class="t">
+    <rect class="col" x="640" y="627" width="140" height="18" rx="4" fill="#94a3b8"/>
+  <text x="710" y="608" text-anchor="middle" font-size="24" font-weight="800" fill="#e2e8f0">약 49만원</text>
+  <text x="710" y="680" text-anchor="middle" font-size="20" fill="#cbd5e1">공설</text>
+  <rect class="col" x="880" y="490" width="140" height="155" rx="6" fill="#fcd34d" style="animation-delay:.4s"/>
+  <text x="950" y="478" text-anchor="middle" font-size="24" font-weight="800" fill="#fde68a">약 448만원</text>
+  <text x="950" y="680" text-anchor="middle" font-size="20" fill="#cbd5e1">사설</text>
+  <line x1="600" y1="645" x2="1080" y2="645" stroke="#64748b" stroke-width="2"/>
+  <text x="60" y="590" font-size="22" fill="#e2e8f0">공설 17개 지자체 중 8곳도 환급 규정 미흡</text>
+  <text x="60" y="630" font-size="22" fill="#e2e8f0">계약자 500명 중 79.4%가 장례 중 계약</text>
+</g>
+</svg>

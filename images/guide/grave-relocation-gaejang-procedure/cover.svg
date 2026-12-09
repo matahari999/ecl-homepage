@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="왼쪽 언덕 위 옛 묘에서 점선 길을 따라 오른쪽 봉안당과 나무로 이어지는 그림">
+<style>
+  .t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+  @keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+  @keyframes dash{to{stroke-dashoffset:-60}}
+  @keyframes sway{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+  .s1{animation:tw 2.8s ease-in-out infinite}.s2{animation:tw 3.6s ease-in-out .9s infinite}
+  .gl{animation:glow 4s ease-in-out infinite}
+  .path{animation:dash 4s linear infinite}
+  .tree{transform-origin:1040px 470px;animation:sway 8s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1530"/><stop offset="1" stop-color="#26355a"/></linearGradient>
+  <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fde68a" stop-opacity=".35"/><stop offset="1" stop-color="#fde68a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g fill="#fef9c3"><circle class="s1" cx="120" cy="250" r="2.5"/><circle class="s2" cx="420" cy="240" r="2"/><circle class="s1" cx="1120" cy="250" r="2.5"/><circle class="s2" cx="760" cy="260" r="2"/></g>
+<text class="t" x="600" y="110" text-anchor="middle" fill="#ffffff" font-size="58" font-weight="700">묘지 개장·이장 절차 6단계</text>
+<text class="t" x="600" y="170" text-anchor="middle" fill="#fde68a" font-size="30">개장신고 2일 → 화장 예약 → 봉안·자연장</text>
+<path d="M0 520 Q250 430 420 470 Q600 515 800 500 T1200 490 V630 H0Z" fill="#17233c"/>
+<!-- 옛 묘 -->
+<ellipse cx="250" cy="468" rx="85" ry="34" fill="#3a4b6e"/>
+<rect x="320" y="420" width="26" height="56" rx="3" fill="#56688f"/>
+<path d="M175 470 Q250 400 325 470Z" fill="#2f5a46"/>
+<!-- 길 -->
+<path class="path" d="M350 485 C 520 540, 640 540, 780 490" stroke="#fde68a" stroke-width="5" fill="none" stroke-dasharray="14 16" stroke-linecap="round"/>
+<!-- 봉안당 -->
+<ellipse class="gl" cx="880" cy="440" rx="140" ry="95" fill="url(#halo)"/>
+<path d="M790 395 L880 352 L970 395Z" fill="#2c3d63"/>
+<rect x="805" y="395" width="150" height="110" fill="#24365a"/>
+<g class="gl" fill="#fcd34d"><rect x="825" y="410" width="20" height="18" rx="2"/><rect x="852" y="410" width="20" height="18" rx="2"/><rect x="879" y="410" width="20" height="18" rx="2"/><rect x="906" y="410" width="20" height="18" rx="2"/><rect x="825" y="436" width="20" height="18" rx="2"/><rect x="852" y="436" width="20" height="18" rx="2"/><rect x="879" y="436" width="20" height="18" rx="2"/><rect x="906" y="436" width="20" height="18" rx="2"/></g>
+<rect x="866" y="465" width="28" height="40" fill="#0f172a"/>
+<!-- 나무 -->
+<g class="tree">
+  <path d="M1040 505 C 1037 470, 1046 440, 1040 400" stroke="#5b4636" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <circle cx="1040" cy="370" r="52" fill="#2f6b4f"/><circle cx="1005" cy="395" r="34" fill="#357a59"/><circle cx="1077" cy="392" r="36" fill="#2a5f46"/>
+</g>
+<g fill="#fff7ed"><circle cx="560" cy="580" r="7"/><circle cx="552" cy="574" r="5"/><circle cx="568" cy="574" r="5"/><circle cx="560" cy="568" r="5"/></g>
+<rect x="557" y="585" width="6" height="28" fill="#4d7c5a"/>
+</svg>

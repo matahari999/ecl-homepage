@@ -26,7 +26,7 @@ import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { config, loadPosts, renderAll, sanitize, textLength, POSTS_DIR, ROOT } from './render.mjs';
+import { config, loadPosts, renderAll, sanitize, textLength, overlap, POSTS_DIR, ROOT } from './render.mjs';
 
 const args = process.argv.slice(2);
 const flag = (n) => args.includes(n);
@@ -255,6 +255,12 @@ function parseJson(text) {
   return JSON.parse(text.slice(s, e + 1));
 }
 
+// 기존 글과 본문이 많이 겹치면 발행·보강을 막는다 (구글 스팸 정책: 지역 이름만 바꾼 비슷한 페이지 금지)
+function dupErrors(post, posts) {
+  const max = config.publish.maxOverlap ?? 0.15;
+  return posts.filter((p) => p.slug !== post.slug).map((p) => [p.slug, overlap(post, p)]).filter(([, r]) => r > max).map(([s, r]) => `본문이 ${s} 글과 ${Math.round(r * 100)}% 겹침 (최대 ${Math.round(max * 100)}%) — 새로 쓰세요`);
+}
+
 function validate(post, posts) {
   const errs = [];
   if (!post.title || post.title.length > 60) errs.push('제목 길이');
@@ -276,6 +282,7 @@ function validate(post, posts) {
     else if (!fs.existsSync(path.join(ROOT, f.src))) errs.push(`이미지 파일 없음: ${f.src}`);
     else if (f.src.endsWith('.svg') && /<script|on[a-z]+\s*=|href\s*=\s*["']https?:/i.test(fs.readFileSync(path.join(ROOT, f.src), 'utf8'))) errs.push(`SVG에 스크립트/외부 링크 금지: ${f.src}`);
   }
+  errs.push(...dupErrors(post, posts));
   let base = post.slug, n = 2;
   while (posts.some((p) => p.slug === post.slug)) post.slug = `${base}-${n++}`;
   return errs;
@@ -447,6 +454,7 @@ async function main() {
     if (!post.description || post.description.length < 50 || post.description.length > 160) errs.push('설명 길이(50~160자)');
     if (!Array.isArray(post.sections) || post.sections.length < 4) errs.push('섹션 4개 미만');
     if (textLength(post) < config.publish.minBodyChars) errs.push(`본문 ${textLength(post)}자`);
+    errs.push(...dupErrors(post, posts));
     if (errs.length) throw new Error('품질 기준 미달: ' + errs.join(', '));
     if (before.publishedAt) post.publishedAt = before.publishedAt;
     post.updatedAt = today();

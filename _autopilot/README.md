@@ -67,3 +67,7 @@ node _autopilot/render.mjs                   # 글 JSON 수정 후 페이지만 
 - `publish.postsPerRun`: 하루 몇 편 (권장 1편)
 - `seedKeywords`: 서치콘솔 데이터가 쌓이기 전 쓸 예비 키워드
 - `businessFacts`: Claude가 회사를 언급할 때 쓰는 사실 (이 범위 밖 내용은 쓰지 않도록 지시됨)
+
+## 중복 글 방지와 관련 글 (2026-12-10)
+- 기존 글과 본문이 15%(`publish.maxOverlap`) 넘게 겹치면 `--publish`·`--refresh`가 거부합니다. 지역 이름만 바꾼 글은 구글 스팸 정책의 도어웨이에 해당할 수 있습니다.
+- "함께 읽으면 좋은 글"은 최신순이 아니라 주제가 가까운 순으로 자동 선정하고, 모든 글이 2곳 이상에서 추천되게 합니다.

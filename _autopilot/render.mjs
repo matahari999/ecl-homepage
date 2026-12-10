@@ -312,14 +312,54 @@ export function reviewInfo(post, reviewer = config.reviewer) {
   return { ...reviewer, date: post.reviewedAt };
 }
 
-function renderPost(post, all) {
+// 본문 5어절 묶음이 얼마나 겹치는지(0~1). 지역 이름만 바꾼 복제 글을 막는 데 사용
+const plain = (p) => (p.sections || []).map((s) => s.html).join(' ').replace(/\[\[.*?\]\]/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+function shingles(p) {
+  const w = plain(p).split(' ');
+  const out = new Set();
+  for (let i = 0; i + 5 <= w.length; i++) out.add(w.slice(i, i + 5).join(' '));
+  return out;
+}
+export function overlap(a, b) {
+  const x = shingles(a), y = shingles(b);
+  if (!x.size || !y.size) return 0;
+  let n = 0;
+  for (const s of x) if (y.has(s)) n++;
+  return n / Math.min(x.size, y.size);
+}
+
+// 함께 읽으면 좋은 글: 최신순이 아니라 주제가 가까운 순. 어디에서도 추천되지 않는 글이 없게 보정
+function relatedMap(all) {
+  const toks = new Map(all.map((p) => [p.slug, new Set(`${p.title} ${(p.keywords || []).join(' ')}`.replace(/[^가-힣a-zA-Z0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 1 && !/\d/.test(w) && !/^(순서|방법|절차|단계|확인|정리|가지|표로|전|후|과정|기준)/.test(w)))]));
+  const df = {};
+  for (const s of toks.values()) for (const w of s) df[w] = (df[w] || 0) + 1;
+  const score = (a, b) => {
+    let n = a.category && a.category === b.category ? 1.5 : 0;
+    for (const w of toks.get(a.slug)) if (toks.get(b.slug).has(w)) n += Math.log(all.length / df[w]);
+    if (JSON.stringify(a.sections).includes(`/guide/${b.slug}`)) n *= 0.5; // 본문에 이미 링크한 글은 뒤로
+    return n;
+  };
+  const map = {}, inbound = {};
+  const near = (p) => all.filter((q) => q !== p).map((q) => [q, score(p, q)]).sort((x, y) => y[1] - x[1]).map(([q]) => q);
+  for (const p of all) {
+    map[p.slug] = near(p).slice(0, 4).map((q) => q.slug);
+    for (const s of map[p.slug]) inbound[s] = (inbound[s] || 0) + 1;
+  }
+  for (const p of all) {
+    for (const q of near(p)) {
+      if ((inbound[p.slug] || 0) >= 2) break;
+      if (map[q.slug].includes(p.slug) || map[q.slug].length >= 6) continue;
+      map[q.slug].push(p.slug);
+      inbound[p.slug] = (inbound[p.slug] || 0) + 1;
+    }
+  }
+  return map;
+}
+
+function renderPost(post, all, related) {
   const rv = reviewInfo(post);
   const bySlug = Object.fromEntries(all.map((p) => [p.slug, p]));
-  // 관련글: 직접 지정된 것 + 최신글로 채워 최대 4개
-  const rel = [...new Set([...(post.related || []), ...all.map((p) => p.slug)])]
-    .filter((s) => s !== post.slug && bySlug[s])
-    .slice(0, 4)
-    .map((s) => bySlug[s]);
+  const rel = (related[post.slug] || []).map((s) => bySlug[s]).filter(Boolean);
   const canonical = url(post);
   const minutes = Math.max(3, Math.round(textLength(post) / 600));
   const jsonLd = [
@@ -687,7 +727,8 @@ export function renderAll() {
   // 더 이상 없는 글의 html 정리
   const keep = new Set(all.map((p) => `${p.slug}.html`).concat(['index.html', 'rss.xml', 'latest.json']));
   for (const f of fs.readdirSync(OUT_DIR)) if (!keep.has(f)) fs.rmSync(path.join(OUT_DIR, f));
-  for (const p of all) fs.writeFileSync(path.join(OUT_DIR, `${p.slug}.html`), renderPost(p, all));
+  const related = relatedMap(all);
+  for (const p of all) fs.writeFileSync(path.join(OUT_DIR, `${p.slug}.html`), renderPost(p, all, related));
   fs.writeFileSync(path.join(OUT_DIR, 'index.html'), renderIndex(all));
   fs.writeFileSync(path.join(OUT_DIR, 'rss.xml'), renderRss(all));
   fs.mkdirSync(path.join(ROOT, 'jangji'), { recursive: true });

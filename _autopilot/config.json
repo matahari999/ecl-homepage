@@ -87,7 +87,8 @@
   "publish": {
     "postsPerRun": 1,
     "internalLinkSources": 3,
-    "minBodyChars": 2200
+    "minBodyChars": 2200,
+    "maxOverlap": 0.15
   },
   "regionTokens": [
     "고양",

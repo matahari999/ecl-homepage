@@ -304,7 +304,16 @@ export function ogImage(post) {
   return fs.existsSync(path.join(ROOT, rel)) ? `${S.origin}${rel.split(path.sep).join('/')}` : '';
 }
 
+// 실제 감수자: config.reviewer.name(실존 인물)이 있고, 그 사람이 확인한 날짜(reviewedAt)가 있으며,
+// 그 뒤로 본문을 고치지 않은 글에만 표시한다. 하나라도 없으면 아무것도 표시하지 않는다.
+export function reviewInfo(post, reviewer = config.reviewer) {
+  if (!reviewer?.name || !reviewer?.title || !post.reviewedAt) return null;
+  if ((post.updatedAt || post.publishedAt) > post.reviewedAt) return null;
+  return { ...reviewer, date: post.reviewedAt };
+}
+
 function renderPost(post, all) {
+  const rv = reviewInfo(post);
   const bySlug = Object.fromEntries(all.map((p) => [p.slug, p]));
   // 관련글: 직접 지정된 것 + 최신글로 채워 최대 4개
   const rel = [...new Set([...(post.related || []), ...all.map((p) => p.slug)])]
@@ -323,6 +332,7 @@ function renderPost(post, all) {
       dateModified: post.updatedAt || post.publishedAt,
       mainEntityOfPage: canonical,
       author: { '@type': 'Organization', name: S.brand, url: S.origin },
+      ...(rv ? { editor: { '@type': 'Person', name: rv.name, jobTitle: rv.title, worksFor: { '@type': 'Organization', name: S.brand } } } : {}),
       publisher: { '@type': 'Organization', name: S.brand, logo: { '@type': 'ImageObject', url: `${S.origin}/logo.png` } },
       image: ogImage(post) || `${S.origin}/logo.png`,
     },
@@ -349,7 +359,7 @@ function renderPost(post, all) {
   <header class="post-h">
     <span class="tag${post.category === '업계 소식' ? ' news' : ''}">${esc(post.category || '가이드')}</span>
     <h1>${esc(post.title)}</h1>
-    <div class="meta">${esc(S.brand)} · <time datetime="${post.publishedAt}">${fmtDate(post.publishedAt)}</time>${post.updatedAt && post.updatedAt !== post.publishedAt ? ` (수정 ${fmtDate(post.updatedAt)})` : ''} · ${minutes}분 읽기</div>
+    <div class="meta">${esc(S.brand)} · <time datetime="${post.publishedAt}">${fmtDate(post.publishedAt)}</time>${post.updatedAt && post.updatedAt !== post.publishedAt ? ` (수정 ${fmtDate(post.updatedAt)})` : ''} · ${minutes}분 읽기${rv ? `<br>감수 ${esc(rv.name)} (${esc([rv.title, rv.credential].filter(Boolean).join(', '))}) · <time datetime="${rv.date}">${fmtDate(rv.date)}</time> 확인` : ''}</div>
   </header>
   ${figure(post.cover, 'cover')}
   ${caseCard(post.caseInfo)}

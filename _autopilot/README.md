@@ -57,6 +57,11 @@ node _autopilot/render.mjs                   # 글 JSON 수정 후 페이지만 
 - 잠시 내리려면 그 JSON에 `"status": "draft"` 추가 → 렌더 → 배포.
 - 발행 기록은 `_guide/log.json` 에 남습니다 (어떤 검색어, 노출·클릭 수치, 어디서 링크했는지).
 
+## 감수자 표시
+- `config.json`의 `reviewer`에 실제 인물의 이름·직함(있으면 자격)을 넣습니다. 가공 인물·필명 금지.
+- 그분이 실제로 읽고 확인한 글만 `node _autopilot/run.mjs --reviewed <slug1>,<slug2>` 로 표시합니다. 자동 작업이 스스로 실행하지 않습니다.
+- 글을 새로 고치면(`--refresh`) 감수 표시는 사라지고, 다시 확인받아야 합니다.
+
 ## 조정할 수 있는 값 (`config.json`)
 - `gsc.minImpressions` 등: 빈칸 기준
 - `publish.postsPerRun`: 하루 몇 편 (권장 1편)

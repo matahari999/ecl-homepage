@@ -405,6 +405,7 @@ function publishPost(post, target, topGuidePages, log) {
   }
   post.related = sources.slice(0, 2);
   delete post.status;
+  delete post.reviewedAt; // 감수일은 실제 감수자가 확인한 뒤 --reviewed 로만 기록
 
   fs.writeFileSync(path.join(POSTS_DIR, `${post.slug}.json`), JSON.stringify(post, null, 2) + '\n');
   log.push({ date: today(), keyword: target.query, source: target.source, slug: post.slug, title: post.title, gsc: post.gsc || null, linkedFrom: sources });
@@ -449,6 +450,7 @@ async function main() {
     if (errs.length) throw new Error('품질 기준 미달: ' + errs.join(', '));
     if (before.publishedAt) post.publishedAt = before.publishedAt;
     post.updatedAt = today();
+    delete post.reviewedAt; // 본문이 바뀌면 감수 표시는 다시 확인받아야 함
     post.sections = post.sections.map((s) => ({ ...s, html: sanitize(s.html) }));
     post.faq = (post.faq || []).map((x) => ({ q: x.q, a: sanitize(x.a) }));
     fs.writeFileSync(f, JSON.stringify(post, null, 2) + '\n');
@@ -457,6 +459,20 @@ async function main() {
     try { execFileSync('node', [path.join(ROOT, '_autopilot', 'og.mjs')], { stdio: 'inherit' }); } catch { console.log('og.png 생성 실패 (계속 진행)'); }
     renderAll();
     console.log(`✓ 보강: ${config.site.origin}${config.site.guidePath}/${slug}\n  제목: ${before.title || '?'}\n    → ${post.title}`);
+    return;
+  }
+
+  // 실제 감수자가 읽고 확인했다고 사람이 알려 준 글에만 실행 (자동 실행 금지)
+  if (opt('--reviewed')) {
+    if (!config.reviewer?.name || !config.reviewer?.title) throw new Error('config.json의 reviewer에 실제 감수자 이름·직함을 먼저 넣으세요.');
+    for (const slug of opt('--reviewed').split(',')) {
+      const f = path.join(POSTS_DIR, `${slug}.json`);
+      const post = JSON.parse(fs.readFileSync(f, 'utf8'));
+      post.reviewedAt = today();
+      fs.writeFileSync(f, JSON.stringify(post, null, 2) + '\n');
+      console.log(`✓ 감수 표시: ${slug} (${config.reviewer.name})`);
+    }
+    renderAll();
     return;
   }
 

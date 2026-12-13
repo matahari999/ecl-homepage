@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-label="연간 사망자 전망 막대그래프">
+<style>
+  .t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  @keyframes grow{0%{transform:scaleY(0)}35%,100%{transform:scaleY(1)}}
+  .b{transform-box:fill-box;transform-origin:bottom;animation:grow 10s ease-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="680" rx="20" fill="#16204a"/>
+<text class="t" x="600" y="64" text-anchor="middle" fill="#fff" font-size="36" font-weight="700">연간 사망자 전망 (국가데이터처, 중위추계)</text>
+<text class="t" x="600" y="104" text-anchor="middle" fill="#cbd5e1" font-size="22">2026년 12월 10일 발표 · 단위: 명</text>
+<line x1="90" y1="590" x2="1110" y2="590" stroke="#64748b" stroke-width="2"/>
+<!-- scale: 754k -> 400px; 1k = 0.5305px -->
+<g>
+<rect class="b" x="130" y="396" width="110" height="194" rx="6" fill="#94a3b8"/>
+<rect class="b" x="295" y="373" width="110" height="217" rx="6" fill="#a5b4fc" style="animation-delay:.2s"/>
+<rect class="b" x="460" y="307" width="110" height="283" rx="6" fill="#c4b5fd" style="animation-delay:.4s"/>
+<rect class="b" x="625" y="223" width="110" height="367" rx="6" fill="#ddd6fe" style="animation-delay:.6s"/>
+<rect class="b" x="790" y="190" width="110" height="400" rx="6" fill="#fde68a" style="animation-delay:.8s"/>
+<rect class="b" x="955" y="229" width="110" height="361" rx="6" fill="#cbd5e1" style="animation-delay:1s"/>
+</g>
+<g class="t" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">
+<text x="185" y="382">36.6만</text><text x="350" y="359">41만</text><text x="515" y="293">53.3만</text><text x="680" y="209">69.2만</text><text x="845" y="176" fill="#fde68a">75.4만</text><text x="1010" y="215">68.1만</text>
+</g>
+<g class="t" fill="#e2e8f0" font-size="24" text-anchor="middle">
+<text x="185" y="625">2026년</text><text x="350" y="625">2030년</text><text x="515" y="625">2040년</text><text x="680" y="625">2050년</text><text x="845" y="625">2060년</text><text x="1010" y="625">2075년</text>
+</g>
+<text class="t" x="845" y="660" text-anchor="middle" fill="#fde68a" font-size="20">정점</text>
+</svg>

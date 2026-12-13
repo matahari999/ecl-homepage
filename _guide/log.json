@@ -619,5 +619,31 @@
       "title": "고양시 후불제 상조: 일산·덕양 장례식장 고르기와 화장·장지 비용",
       "description": "고양시에서 후불제 상조로 장례를 치를 때 일산·덕양 중 어디서 모실지, 서울시립승화원 화장료와 6개월 거주 기준, 고양시 봉안당·수목장 위치까지 2026년 12월 공식 자료로 확인해 정리했습니다."
     }
+  },
+  {
+    "date": "2026-12-14",
+    "keyword": "장례·상조 업계 최신 소식",
+    "source": "news",
+    "slug": "news-20261214-death-projection-cremation-check",
+    "title": "사망자 2030년 41만명 전망, 3일장 화장 미리 확인할 4가지",
+    "gsc": null,
+    "linkedFrom": [
+      "news-20261210-plan-own-funeral-ahead",
+      "grave-relocation-gaejang-procedure",
+      "news-20261203-bongandang-terms-refund"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "type": "refresh",
+    "slug": "cremation-reservation-ehaneul",
+    "before": {
+      "title": "화장 예약 방법 e하늘: 임종 당일 5단계와 마감 때 대처 3가지",
+      "description": "화장 예약 방법을 e하늘 장사정보시스템 기준으로 정리했습니다. 사망진단서 발급 후 회차 선택까지 5단계, 관내·관외 확인, 원하는 날짜가 마감됐을 때 대처법과 화장 당일 준비물을 안내합니다."
+    },
+    "after": {
+      "title": "화장 예약 방법 e하늘: 임종 당일 5단계와 마감 때 대처 3가지",
+      "description": "화장 예약 방법을 e하늘 장사정보시스템 기준으로 정리했습니다. 사망진단서 발급 후 회차 선택까지 5단계, 서울시립승화원 관내 6개월 기준, 겨울철 마감 때 대처법과 화장 당일 준비물을 안내합니다."
+    }
   }
 ]

@@ -2,8 +2,8 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 
 const Services = () => {
-  const title = '요양병원 연결·방문요양서비스 신청 | 이음케어라이프';
-  const description = '요양병원 매칭부터 방문요양서비스, 장기요양보험 등급 신청까지. 고양·일산·파주·김포 지역 24시간 무료 상담. 이음케어라이프.';
+  const title = '상조·요양·바른길 장지 협력 서비스 | 이음케어라이프';
+  const description = '후불제상조, 요양병원 연결, 방문요양과 바른길 MOU 장지 협력 서비스를 안내합니다. 고양·일산·파주·김포 지역 24시간 무료 상담. 이음케어라이프.';
   const canonical = 'https://ecl.ai.kr/services';
   const ogImage = 'https://ecl.ai.kr/logo.png';
 
@@ -26,7 +26,7 @@ const Services = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4 text-center">서비스 소개</h1>
         <p className="text-slate-600 text-center mb-12 max-w-2xl mx-auto">
-          이음케어라이프에서 제공하는 믿을 수 있는 3가지 주요 서비스를 안내해 드립니다.
+          이음케어라이프의 주요 서비스와 MOU 협력 서비스를 안내해 드립니다.
         </p>
 
         <div className="space-y-12">
@@ -113,6 +113,18 @@ const Services = () => {
               <Link to="/services/home-care" className="inline-flex items-center gap-1 mt-6 text-blue-600 font-bold hover:gap-2 transition-all">
                 자세히 보기 →
               </Link>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl p-4 md:p-8 shadow-sm border border-slate-100">
+            <span className="inline-block px-3 py-1 mb-4 rounded-full bg-blue-50 text-blue-700 text-sm font-bold">MOU 협력 서비스</span>
+            <h2 className="text-2xl font-bold text-slate-900 mb-4">장례법인 바른길 장지 안내</h2>
+            <p className="text-slate-600 mb-4 leading-relaxed">이음케어라이프와 장례법인 바른길은 MOU를 체결했습니다. 봉안당·수목장 선택, 묘지 조성, 개장·이장 관련 상담을 연결합니다.</p>
+            <p className="text-slate-600 leading-relaxed">장지 관련 서비스와 발인부터 안치·추모까지의 흐름을 확인해 보세요.</p>
+            <a href="/services/barungil/" className="inline-flex items-center mt-6 text-blue-600 font-bold hover:text-blue-700">바른길 협력 서비스 자세히 보기 →</a>
+            <div className="mt-6 flex flex-col sm:flex-row gap-3">
+              <a href="tel:1588-9012" className="px-4 py-3 rounded-xl bg-blue-600 text-white text-center font-bold">대표 상담 1588-9012</a>
+              <a href="tel:010-8942-2244" className="px-4 py-3 rounded-xl bg-slate-900 text-white text-center font-bold">바른길 협력 담당자 010-8942-2244</a>
             </div>
           </div>
         </div>

@@ -94,17 +94,40 @@ async function main() {
       // Give React Router + Helmet + the legacy patch scripts time to settle.
       await page.waitForSelector('header', { timeout: 10000 }).catch(() => {});
       await page.waitForTimeout(1500);
+      await page.locator('#ecl-default-canonical').evaluateAll((elements) => elements.forEach((element) => element.remove()));
 
-      const html = await page.content();
+      // Keep route metadata distinct from the homepage shell metadata.
+      await page.evaluate(() => {
+        const managed = new Set([...document.querySelectorAll('meta[data-rh="true"]')]
+          .map((element) => element.getAttribute('name') || element.getAttribute('property')));
+        document.querySelectorAll('meta:not([data-rh])').forEach((element) => {
+          if (managed.has(element.getAttribute('name') || element.getAttribute('property'))) element.remove();
+        });
+      });
+
+      const html = (await page.content()).replace(/[ \t]+$/gm, '');
       const outPath = path.join(distDir, outFile);
       fs.mkdirSync(path.dirname(outPath), { recursive: true });
       fs.writeFileSync(outPath, html, 'utf-8');
+      if (route === '/services') {
+        fs.mkdirSync(path.join(distDir, 'services'), { recursive: true });
+        fs.writeFileSync(path.join(distDir, 'services', 'index.html'), html, 'utf-8');
+      }
       console.log(`  -> wrote ${outFile} (${(html.length / 1024).toFixed(1)} KB)`);
       await page.close();
     }
   } finally {
     await browser.close();
     server.close();
+  }
+
+  for (const directory of ['jangji', 'services/barungil', 'guide', 'images/guide']) {
+    fs.cpSync(path.resolve(__dirname, '..', directory), path.join(distDir, directory), { recursive: true });
+    console.log(`Copied static route /${directory}/`);
+  }
+
+  for (const file of ['ecl-track.js', 'og-home.jpg', 'guide-sitemap.xml']) {
+    fs.copyFileSync(path.resolve(__dirname, '..', file), path.join(distDir, file));
   }
 
   console.log('Prerender complete.');

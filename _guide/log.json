@@ -645,5 +645,31 @@
       "title": "화장 예약 방법 e하늘: 임종 당일 5단계와 마감 때 대처 3가지",
       "description": "화장 예약 방법을 e하늘 장사정보시스템 기준으로 정리했습니다. 사망진단서 발급 후 회차 선택까지 5단계, 서울시립승화원 관내 6개월 기준, 겨울철 마감 때 대처법과 화장 당일 준비물을 안내합니다."
     }
+  },
+  {
+    "date": "2026-12-17",
+    "keyword": "자연장 잔디장 수목장 차이",
+    "source": "jangji",
+    "slug": "natural-burial-lawn-tree-flower-difference",
+    "title": "자연장 잔디장 수목장 차이: 화초장까지 비교표와 고르는 질문 5가지",
+    "gsc": null,
+    "linkedFrom": [
+      "news-20261214-death-projection-cremation-check",
+      "news-20261210-plan-own-funeral-ahead",
+      "grave-relocation-gaejang-procedure"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "type": "refresh",
+    "slug": "funeral-3-day-procedure",
+    "before": {
+      "title": "3일장 일정과 절차: 날짜 계산법, 1·2·3일차 순서와 발인 시간",
+      "description": "3일장은 돌아가신 날이 1일차, 셋째 날이 발인입니다. 3일장 날짜 계산, 장례식 1·2·3일차 일정과 절차 순서, 3일차 발인부터 화장·봉안까지 끝나는 시간 흐름을 표로 정리했습니다."
+    },
+    "after": {
+      "title": "3일장 일정과 절차: 날짜 계산법, 1·2·3일차 순서와 발인 시간",
+      "description": "3일장은 돌아가신 날이 1일차, 셋째 날이 발인입니다. 날짜 계산, 1·2·3일차 일정과 절차, 발인 시간 정하는 법, 화장·봉안까지 끝나는 시간을 2026년 12월 기준으로 표로 정리했습니다."
+    }
   }
 ]

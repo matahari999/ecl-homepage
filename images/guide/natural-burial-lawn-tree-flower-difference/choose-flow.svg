@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="자연장 방식 고르는 질문 흐름">
+<style>
+  .t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  @keyframes fade{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:none}}
+  .r{opacity:0;animation:fade 1.2s ease-out forwards}
+  .r1{animation-delay:.2s}.r2{animation-delay:1s}.r3{animation-delay:1.8s}.r4{animation-delay:2.6s}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.r{opacity:1}}
+</style>
+<rect width="1200" height="720" rx="24" fill="#16213f"/>
+<text class="t" x="600" y="64" text-anchor="middle" font-size="36" font-weight="700" fill="#fff">우리 가족에게 맞는 자연장, 질문 4개로 좁히기</text>
+<g class="t" font-size="26">
+<g class="r r1"><rect x="60" y="110" width="660" height="110" rx="16" fill="#25335e"/><text x="90" y="157" fill="#f3c86b" font-weight="700">질문 1</text><text x="90" y="198" fill="#fff">나중에 옮길(이장) 가능성이 있나요?</text>
+<path d="M730 165 H800" stroke="#cfd8f0" stroke-width="3"/><rect x="810" y="120" width="330" height="90" rx="14" fill="#3b3150"/><text x="975" y="160" text-anchor="middle" fill="#fff">예 → 봉안 먼저 검토</text><text x="975" y="194" text-anchor="middle" fill="#cfd8f0" font-size="21">자연장은 이장이 어려움</text></g>
+<g class="r r2"><rect x="60" y="250" width="660" height="110" rx="16" fill="#25335e"/><text x="90" y="297" fill="#f3c86b" font-weight="700">질문 2</text><text x="90" y="338" fill="#fff">예산이 가장 중요한가요?</text>
+<path d="M730 305 H800" stroke="#cfd8f0" stroke-width="3"/><rect x="810" y="260" width="330" height="90" rx="14" fill="#2f5a45"/><text x="975" y="300" text-anchor="middle" fill="#fff">예 → 공설 잔디장</text><text x="975" y="334" text-anchor="middle" fill="#cfd8f0" font-size="21">거주 요건 확인</text></g>
+<g class="r r3"><rect x="60" y="390" width="660" height="110" rx="16" fill="#25335e"/><text x="90" y="437" fill="#f3c86b" font-weight="700">질문 3</text><text x="90" y="478" fill="#fff">정확한 자리·부부 합장이 꼭 필요한가요?</text>
+<path d="M730 445 H800" stroke="#cfd8f0" stroke-width="3"/><rect x="810" y="400" width="330" height="90" rx="14" fill="#2f5a45"/><text x="975" y="440" text-anchor="middle" fill="#fff">예 → 수목장(부부·가족목)</text><text x="975" y="474" text-anchor="middle" fill="#cfd8f0" font-size="21">나무 교체 조건 확인</text></g>
+<g class="r r4"><rect x="60" y="530" width="660" height="110" rx="16" fill="#25335e"/><text x="90" y="577" fill="#f3c86b" font-weight="700">질문 4</text><text x="90" y="618" fill="#fff">정원 같은 밝은 분위기를 원하나요?</text>
+<path d="M730 585 H800" stroke="#cfd8f0" stroke-width="3"/><rect x="810" y="540" width="330" height="90" rx="14" fill="#5a3f52"/><text x="975" y="580" text-anchor="middle" fill="#fff">예 → 화초장</text><text x="975" y="614" text-anchor="middle" fill="#cfd8f0" font-size="21">관리비 갱신 확인</text></g>
+</g>
+<text class="t" x="600" y="690" text-anchor="middle" font-size="21" fill="#cfd8f0">세 방식 모두 골분을 묻는 자연장 · 용기는 생분해성 · 유품은 함께 묻지 않음</text>
+</svg>

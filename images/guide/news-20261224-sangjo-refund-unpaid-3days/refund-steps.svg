@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="해지 요청부터 신고까지 5단계 타임라인">
+<style>
+  .t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  @keyframes pop{0%{opacity:0;transform:translateY(12px)}20%,100%{opacity:1;transform:translateY(0)}}
+  .p{animation:pop 10s ease-out infinite both}
+  @keyframes line{0%{stroke-dashoffset:1000}40%,100%{stroke-dashoffset:0}}
+  .l{stroke-dasharray:1000;animation:line 10s ease-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="520" rx="16" fill="#1a2146"/>
+<text class="t" x="600" y="62" text-anchor="middle" fill="#fff" font-size="36" font-weight="700">해약환급금을 못 받았을 때 순서</text>
+<line class="l" x1="130" y1="200" x2="1070" y2="200" stroke="#6366f1" stroke-width="6"/>
+<g class="t" text-anchor="middle">
+ <g class="p"><circle cx="130" cy="200" r="38" fill="#6366f1"/><text x="130" y="213" fill="#fff" font-size="34" font-weight="700">1</text>
+  <text x="130" y="285" fill="#fde68a" font-size="26" font-weight="700">서면 해지 요청</text>
+  <text x="130" y="322" fill="#e2e8f0" font-size="21">문자·이메일·</text><text x="130" y="350" fill="#e2e8f0" font-size="21">내용증명으로 기록</text></g>
+ <g class="p" style="animation-delay:.8s"><circle cx="365" cy="200" r="38" fill="#818cf8"/><text x="365" y="213" fill="#fff" font-size="34" font-weight="700">2</text>
+  <text x="365" y="285" fill="#fde68a" font-size="26" font-weight="700">3영업일 확인</text>
+  <text x="365" y="322" fill="#e2e8f0" font-size="21">입금액·내역서를</text><text x="365" y="350" fill="#e2e8f0" font-size="21">계산 금액과 비교</text></g>
+ <g class="p" style="animation-delay:1.6s"><circle cx="600" cy="200" r="38" fill="#a5b4fc"/><text x="600" y="213" fill="#1a2146" font-size="34" font-weight="700">3</text>
+  <text x="600" y="285" fill="#fde68a" font-size="26" font-weight="700">서면 독촉</text>
+  <text x="600" y="322" fill="#e2e8f0" font-size="21">지급일·지연배상금</text><text x="600" y="350" fill="#e2e8f0" font-size="21">지급을 함께 요구</text></g>
+ <g class="p" style="animation-delay:2.4s"><circle cx="835" cy="200" r="38" fill="#c4b5fd"/><text x="835" y="213" fill="#1a2146" font-size="34" font-weight="700">4</text>
+  <text x="835" y="285" fill="#fde68a" font-size="26" font-weight="700">1372 상담</text>
+  <text x="835" y="322" fill="#e2e8f0" font-size="21">한국소비자원</text><text x="835" y="350" fill="#e2e8f0" font-size="21">피해구제 신청</text></g>
+ <g class="p" style="animation-delay:3.2s"><circle cx="1070" cy="200" r="38" fill="#ddd6fe"/><text x="1070" y="213" fill="#1a2146" font-size="34" font-weight="700">5</text>
+  <text x="1070" y="285" fill="#fde68a" font-size="26" font-weight="700">신고</text>
+  <text x="1070" y="322" fill="#e2e8f0" font-size="21">공정위 또는</text><text x="1070" y="350" fill="#e2e8f0" font-size="21">관할 시·도</text></g>
+</g>
+<rect x="130" y="405" width="940" height="70" rx="12" fill="#2a3266"/>
+<text class="t" x="600" y="450" text-anchor="middle" fill="#ffffff" font-size="24">단계마다 날짜·금액·대화 기록을 남겨 두면 다음 단계가 빨라집니다</text>
+</svg>

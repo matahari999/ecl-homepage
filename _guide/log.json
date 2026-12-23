@@ -671,5 +671,31 @@
       "title": "3일장 일정과 절차: 날짜 계산법, 1·2·3일차 순서와 발인 시간",
       "description": "3일장은 돌아가신 날이 1일차, 셋째 날이 발인입니다. 날짜 계산, 1·2·3일차 일정과 절차, 발인 시간 정하는 법, 화장·봉안까지 끝나는 시간을 2026년 12월 기준으로 표로 정리했습니다."
     }
+  },
+  {
+    "date": "2026-12-24",
+    "keyword": "상조 해약환급금 미지급",
+    "source": "manual",
+    "slug": "news-20261224-sangjo-refund-unpaid-3days",
+    "title": "상조 해약환급금 안 줄 때: 3영업일 기한과 대처 4단계",
+    "gsc": null,
+    "linkedFrom": [
+      "natural-burial-lawn-tree-flower-difference",
+      "news-20261214-death-projection-cremation-check",
+      "news-20261210-plan-own-funeral-ahead"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "type": "refresh",
+    "slug": "after-death-checklist",
+    "before": {
+      "title": "부모님 사망 후 해야 할 일: 사망신고 전 준비부터 1·3·6개월 기한까지",
+      "description": "부모님 사망 후 해야 할 일을 순서대로 정리했습니다. 사망신고 1개월과 과태료, 신고 다음 날 금융거래 차단 전 할 일, 안심상속 결과 기간, 상속포기 3개월·상속세 6개월 기한까지 확인하세요."
+    },
+    "after": {
+      "title": "부모님 사망 후 해야 할 일: 사망신고 전 준비부터 1·3·6개월 기한까지",
+      "description": "부모님 사망 후 해야 할 일을 순서대로 정리했습니다. 사망신고 1개월과 과태료, 금융거래 차단 전 할 일, 안심상속, 상속포기 3개월, 상속세·취득세·차량 이전 6개월 기한까지 확인하세요."
+    }
   }
 ]

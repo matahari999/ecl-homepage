@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="사설봉안당 운영자가 바뀔 때 지금과 개정안을 비교한 그림">
+<style>
+  .t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  @keyframes in{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
+  .a{animation:in 1.2s ease-out both}
+  .d1{animation-delay:.4s}.d2{animation-delay:.9s}.d3{animation-delay:1.4s}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="560" fill="#1b2147"/>
+<text class="t" x="600" y="56" text-anchor="middle" fill="#fff" font-size="34" font-weight="700">운영자가 바뀔 때: 지금 vs 개정안</text>
+<!-- row 1 -->
+<text class="t" x="60" y="140" fill="#fca5a5" font-size="28" font-weight="700">지금</text>
+<g class="a"><rect x="170" y="100" width="280" height="90" rx="14" fill="#2f3768"/>
+<text class="t" x="310" y="140" text-anchor="middle" fill="#fff" font-size="24">경매 등으로</text>
+<text class="t" x="310" y="172" text-anchor="middle" fill="#fff" font-size="24">시설 주인 변경</text></g>
+<path d="M455 145 H500" stroke="#94a3b8" stroke-width="5"/><path d="M510 145 l-14 -9 v18z" fill="#94a3b8"/>
+<g class="a d1"><rect x="515" y="100" width="280" height="90" rx="14" fill="#2f3768"/>
+<text class="t" x="655" y="140" text-anchor="middle" fill="#fff" font-size="24">계약을 이어받는</text>
+<text class="t" x="655" y="172" text-anchor="middle" fill="#fff" font-size="24">규정이 따로 없음</text></g>
+<path d="M800 145 H845" stroke="#94a3b8" stroke-width="5"/><path d="M855 145 l-14 -9 v18z" fill="#94a3b8"/>
+<g class="a d2"><rect x="860" y="100" width="290" height="90" rx="14" fill="#5b2a3a"/>
+<text class="t" x="1005" y="140" text-anchor="middle" fill="#fff" font-size="24">유골 이전·출입 제한</text>
+<text class="t" x="1005" y="172" text-anchor="middle" fill="#fff" font-size="24">관리 부실 사례</text></g>
+<!-- row 2 -->
+<text class="t" x="60" y="300" fill="#86efac" font-size="28" font-weight="700">개정안</text>
+<g class="a d1"><rect x="170" y="260" width="280" height="90" rx="14" fill="#2f3768"/>
+<text class="t" x="310" y="300" text-anchor="middle" fill="#fff" font-size="24">운영자 사망·</text>
+<text class="t" x="310" y="332" text-anchor="middle" fill="#fff" font-size="24">영업 양도·합병</text></g>
+<path d="M455 305 H500" stroke="#94a3b8" stroke-width="5"/><path d="M510 305 l-14 -9 v18z" fill="#94a3b8"/>
+<g class="a d2"><rect x="515" y="260" width="280" height="90" rx="14" fill="#2f3768"/>
+<text class="t" x="655" y="300" text-anchor="middle" fill="#fff" font-size="24">상속인·양수인·</text>
+<text class="t" x="655" y="332" text-anchor="middle" fill="#fff" font-size="24">합병 법인이 승계</text></g>
+<path d="M800 305 H845" stroke="#94a3b8" stroke-width="5"/><path d="M855 305 l-14 -9 v18z" fill="#94a3b8"/>
+<g class="a d3"><rect x="860" y="260" width="290" height="90" rx="14" fill="#1f5640"/>
+<text class="t" x="1005" y="300" text-anchor="middle" fill="#fff" font-size="24">이용 계약·관리</text>
+<text class="t" x="1005" y="332" text-anchor="middle" fill="#fff" font-size="24">의무가 이어짐</text></g>
+<!-- note -->
+<rect x="60" y="400" width="1080" height="120" rx="14" fill="#262d5c" stroke="#fde68a" stroke-width="2"/>
+<text class="t" x="600" y="448" text-anchor="middle" fill="#fde68a" font-size="25" font-weight="700">2026년 12월 24일 국회 발의 단계 · 아직 시행되는 법이 아닙니다</text>
+<text class="t" x="600" y="490" text-anchor="middle" fill="#e2e8f0" font-size="23">상임위 심사 → 법사위 → 본회의를 거쳐야 하므로, 지금은 계약서·영수증으로 지킵니다</text>
+</svg>

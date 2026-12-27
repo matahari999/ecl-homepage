@@ -9,7 +9,8 @@
 | 2026-12-14 | 고양누리새마을금고 (홈페이지 공지·소식지 "MOU 지정시행사/제휴업체" 소개) | 협약 기관 | https://ecl.ai.kr/guide/goyang-postpaid-sangjo , https://ecl.ai.kr/guide/cremation-reservation-ehaneul | 제안함 (사람이 요청 필요) |
 | 2026-12-17 | 파주중앙새마을금고 (홈페이지 공지·소식지 "MOU 지정시행사/제휴업체" 소개) | 협약 기관 | https://ecl.ai.kr/guide/paju-postpaid-sangjo , https://ecl.ai.kr/guide/natural-burial-lawn-tree-flower-difference | 제안함 (사람이 요청 필요) |
 | 2026-12-24 | 송포농협 (홈페이지 공지·조합원 소식지 "MOU 지정시행사/협력업체" 소개) | 협약 기관 | https://ecl.ai.kr/guide/goyang-postpaid-sangjo , https://ecl.ai.kr/guide/after-death-checklist | 제안함 (사람이 요청 필요) |
+| 2026-12-28 | 고양·파주 지역 언론(예: 고양신문 등 지역 주간지) 생활·독자기고면 — 사설봉안당 장사법 개정안 관련 소비자 안내 칼럼 제공 | 지역 매체 | https://ecl.ai.kr/guide/news-20261228-private-bongandang-owner-change , https://ecl.ai.kr/guide/funeral-cost-inheritance-tax-deduction | 제안함 (사람이 기고 문의 필요) |
 
 ## 남은 후보 (아직 제안하지 않음)
 - 자료형 콘텐츠: 고양·파주·김포 화장장 관내·관외 요금 비교표, 사망 후 기한 달력
-- 고양·파주·김포 지역 언론, 장례·상조 전문 매체 보도자료·칼럼
+- 김포 지역 언론, 장례·상조 전문 매체 보도자료·칼럼 (고양·파주 지역 언론은 12-28 제안)

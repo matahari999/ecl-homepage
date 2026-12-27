@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="짙은 남색 배경에 봉안당 건물과 열쇠가 다음 관리자에게 이어지는 화살표, 국화가 그려진 그림">
+<style>
+  .t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  @keyframes key{0%{transform:translateX(0);opacity:0}15%{opacity:1}75%{opacity:1}100%{transform:translateX(300px);opacity:0}}
+  @keyframes tw{0%,100%{opacity:.35}50%{opacity:1}}
+  @keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+  .k{animation:key 8s ease-in-out infinite}
+  .s{animation:tw 5s ease-in-out infinite}
+  .g{animation:glow 6s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141b3a"/><stop offset="1" stop-color="#2d2a5c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle class="s" cx="100" cy="60" r="2.5" fill="#fff"/><circle class="s" cx="1100" cy="70" r="2" fill="#fff" style="animation-delay:1.5s"/><circle class="s" cx="960" cy="36" r="2" fill="#fff" style="animation-delay:3s"/>
+<text class="t" x="600" y="108" text-anchor="middle" fill="#ffffff" font-size="54" font-weight="700">사설봉안당 주인 바뀌면 유골은?</text>
+<text class="t" x="600" y="162" text-anchor="middle" fill="#fde68a" font-size="30">권리·의무 승계 장사법 개정안 · 지금 확인할 5가지</text>
+<!-- building -->
+<g transform="translate(170,250)">
+  <polygon points="0,70 140,0 280,70" fill="#c7b98f"/>
+  <rect x="20" y="70" width="240" height="220" fill="#f3ecd8"/>
+  <g fill="#3b4478">
+    <rect x="45" y="100" width="40" height="40" rx="4"/><rect x="120" y="100" width="40" height="40" rx="4"/><rect x="195" y="100" width="40" height="40" rx="4"/>
+    <rect x="45" y="160" width="40" height="40" rx="4"/><rect x="195" y="160" width="40" height="40" rx="4"/>
+  </g>
+  <rect x="115" y="200" width="50" height="90" rx="4" fill="#6b5b3e"/>
+  <rect x="-20" y="290" width="320" height="14" rx="4" fill="#8b80b8"/>
+</g>
+<!-- key moving -->
+<g class="k">
+  <g transform="translate(500,400)">
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#fbbf24" stroke-width="10"/>
+    <rect x="22" y="-5" width="70" height="10" rx="3" fill="#fbbf24"/>
+    <rect x="70" y="5" width="8" height="16" fill="#fbbf24"/><rect x="84" y="5" width="8" height="12" fill="#fbbf24"/>
+  </g>
+</g>
+<path d="M490 470 H850" stroke="#a5b4fc" stroke-width="6" stroke-dasharray="14 12" fill="none"/>
+<path d="M850 470 l-22 -14 v28 z" fill="#a5b4fc"/>
+<!-- contract doc -->
+<g transform="translate(880,270)">
+  <rect width="190" height="250" rx="10" fill="#f8f4e8"/>
+  <rect x="25" y="30" width="140" height="16" rx="4" fill="#3b4478"/>
+  <rect x="25" y="70" width="125" height="10" rx="3" fill="#94a3b8"/>
+  <rect x="25" y="95" width="140" height="10" rx="3" fill="#94a3b8"/>
+  <rect x="25" y="120" width="110" height="10" rx="3" fill="#94a3b8"/>
+  <text class="t" x="95" y="205" text-anchor="middle" fill="#3b4478" font-size="30" font-weight="700">계약 유지</text>
+</g>
+<!-- chrysanthemum -->
+<g class="g" transform="translate(110,560)">
+  <circle r="20" fill="#fef3c7"/><circle r="9" fill="#fbbf24"/>
+</g>
+<rect x="107" y="578" width="6" height="40" fill="#4d7c5a"/>
+</svg>

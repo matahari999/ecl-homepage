@@ -283,6 +283,48 @@
   <script src="/ecl-track.js" defer></script>
 </head>
   <body>
+<!-- ECL_PARTNER_BAR -->
+<style>
+#ecl-pbar{display:none;position:fixed;top:0;left:0;right:0;height:52px;z-index:1001;background:linear-gradient(90deg,#fbbf24,#f59e0b);color:#0f172a;font-family:'Noto Sans KR',system-ui,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.25);align-items:center}
+html.ecl-pbar-on #ecl-pbar{display:flex}
+html.ecl-pbar-on #root{padding-top:52px;background:#0a0f1e}
+html.ecl-pbar-on #root .fixed.top-0.left-0.w-full:not(.inset-0){top:52px}
+#ecl-pbar .go{flex:1;min-width:0;height:100%;display:flex;align-items:center;justify-content:center;gap:18px;padding:0 0 0 16px;border:0;background:none;color:inherit;font:inherit;cursor:pointer;text-align:left}
+#ecl-pbar .lb{flex:none;background:#0f172a;color:#fbbf24;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px;white-space:nowrap}
+#ecl-pbar .vw{min-width:0;overflow:hidden}
+#ecl-pbar .tr{display:flex;width:max-content}
+#ecl-pbar .st{display:flex}
+#ecl-pbar .st+.st{display:none}
+#ecl-pbar .it{white-space:nowrap;font-weight:700;font-size:16px;padding-right:22px}
+#ecl-pbar .x{flex:none;width:44px;height:44px;margin:0 6px;border:0;border-radius:50%;background:none;color:#0f172a;font-size:20px;line-height:1;cursor:pointer}
+#ecl-pbar .x:hover{background:rgba(15,23,42,.12)}
+#ecl-pbar button:focus-visible{outline:3px solid #0f172a;outline-offset:-3px}
+@media(max-width:980px){
+#ecl-pbar .go{gap:10px;padding-left:10px;justify-content:flex-start}
+#ecl-pbar .lb{font-size:13px;padding:5px 10px}
+#ecl-pbar .it{font-size:15px}
+#ecl-pbar .st+.st{display:flex}
+#ecl-pbar .tr{animation:ecl-pbar-mv 18s linear infinite}
+#ecl-pbar:hover .tr{animation-play-state:paused}
+}
+@keyframes ecl-pbar-mv{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){#ecl-pbar .tr{animation:none}}
+</style>
+<div id="ecl-pbar" role="region" aria-label="협약기관 안내">
+<button type="button" class="go" onclick="openPartnerModal()" aria-label="협약기관 보기: 일산새마을금고, 고양누리새마을금고, 파주중앙새마을금고, 송포농협, 국제청년환경연합회"><span class="lb">MOU 협약기관</span><span class="vw"><span class="tr"><span class="st"><span class="it">🏦 일산새마을금고</span><span class="it">🏦 고양누리새마을금고</span><span class="it">🏦 파주중앙새마을금고</span><span class="it">🌾 송포농협</span><span class="it">🌍 국제청년환경연합회</span></span><span class="st" aria-hidden="true"><span class="it">🏦 일산새마을금고</span><span class="it">🏦 고양누리새마을금고</span><span class="it">🏦 파주중앙새마을금고</span><span class="it">🌾 송포농협</span><span class="it">🌍 국제청년환경연합회</span></span></span></span></button>
+<button type="button" class="x" aria-label="협약기관 배너 닫기" onclick="eclClosePbar()">&#x2715;</button>
+</div>
+<script>
+// 닫으면 그날 하루 동안 다시 띄우지 않는다
+(function(){
+  var K='ecl-pbar-closed', d=new Date(), today=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(), v=null;
+  try{v=localStorage.getItem(K)}catch(e){}
+  if(v!==today)document.documentElement.classList.add('ecl-pbar-on');
+  window.eclClosePbar=function(){document.documentElement.classList.remove('ecl-pbar-on');try{localStorage.setItem(K,today)}catch(e){}};
+})();
+</script>
+<!-- /ECL_PARTNER_BAR -->
+
     <div class="preloader">
       <div class="preloader-icon"><span></span></div>
     </div>

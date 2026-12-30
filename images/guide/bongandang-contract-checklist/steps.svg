@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="봉안당 계약 전 4단계: 집에서 조회, 사용 조건 확인, 현장 방문, 서류 받기">
+<style>
+  .t{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  @keyframes pop{0%,100%{opacity:0}50%{opacity:.8}}
+  @keyframes run{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
+  .p{animation:pop 6s ease-in-out infinite}
+  .ln{stroke-dasharray:10 10;animation:run 3s linear infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="560" rx="24" fill="#16203f"/>
+<text class="t" x="600" y="64" text-anchor="middle" fill="#fff" font-size="36" font-weight="700">봉안당 계약 전 4단계</text>
+<text class="t" x="600" y="104" text-anchor="middle" fill="#cbd5f5" font-size="22">서명은 마지막에 · 가격표와 계약서는 같은 내용인지 대조</text>
+<line class="ln" x1="150" y1="200" x2="1050" y2="200" stroke="#8b80b8" stroke-width="6"/>
+<g class="t" text-anchor="middle">
+  <g><circle class="p" cx="150" cy="200" r="56" fill="none" stroke="#fde68a" stroke-width="4"/><circle cx="150" cy="200" r="46" fill="#fde68a"/><text x="150" y="214" font-size="40" font-weight="700" fill="#16203f">1</text></g>
+  <g><circle class="p" style="animation-delay:1.5s" cx="450" cy="200" r="56" fill="none" stroke="#fde68a" stroke-width="4"/><circle cx="450" cy="200" r="46" fill="#fde68a"/><text x="450" y="214" font-size="40" font-weight="700" fill="#16203f">2</text></g>
+  <g><circle class="p" style="animation-delay:3s" cx="750" cy="200" r="56" fill="none" stroke="#fde68a" stroke-width="4"/><circle cx="750" cy="200" r="46" fill="#fde68a"/><text x="750" y="214" font-size="40" font-weight="700" fill="#16203f">3</text></g>
+  <g><circle class="p" style="animation-delay:4.5s" cx="1050" cy="200" r="56" fill="none" stroke="#fde68a" stroke-width="4"/><circle cx="1050" cy="200" r="46" fill="#fde68a"/><text x="1050" y="214" font-size="40" font-weight="700" fill="#16203f">4</text></g>
+  <g fill="#fff" font-size="28" font-weight="700">
+    <text x="150" y="300">집에서 조회</text><text x="450" y="300">사용 조건</text><text x="750" y="300">현장 방문</text><text x="1050" y="300">서류 받기</text>
+  </g>
+  <g fill="#cbd5f5" font-size="21">
+    <text x="150" y="350">정식 신고 시설인지</text><text x="150" y="384">운영 주체</text><text x="150" y="418">가격 등록 여부</text>
+    <text x="450" y="350">사용기간·연장</text><text x="450" y="384">사용자 명의</text><text x="450" y="418">관리비 선납·미납</text>
+    <text x="750" y="350">안치단 위치·높이</text><text x="750" y="384">부부단 자리</text><text x="750" y="418">교통·참배 방식</text>
+    <text x="1050" y="350">계약서·약관</text><text x="1050" y="384">거래명세서</text><text x="1050" y="418">봉안증·영수증</text>
+  </g>
+</g>
+<rect x="150" y="466" width="900" height="56" rx="14" fill="#232f57"/>
+<text class="t" x="600" y="503" text-anchor="middle" fill="#fde68a" font-size="22">장례 중이라면 화장 예약을 먼저 확정하고, 장지는 1·2·4단계만이라도 확인</text>
+</svg>

@@ -721,6 +721,33 @@ function renderRss(all) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>${esc(S.guideTitle)} - ${esc(S.brand)}</title><link>${S.origin}${S.guidePath}</link><description>${esc(S.guideDescription)}</description><language>ko</language>\n${items}\n</channel></rss>\n`;
 }
 
+/** 메인 화면(index.html)에 정적으로 들어가는 블로그 글 링크. 검색로봇이 자바스크립트 없이도 모든 글을 찾게 한다 */
+const HOME_KEY_SLUGS = ['funeral-3-day-procedure', 'after-death-checklist', 'funeral-cost-average-3day', 'postpaid-sangjo-how-it-works', 'goyang-postpaid-sangjo', 'paju-postpaid-sangjo', 'gimpo-postpaid-sangjo', 'cremation-reservation-ehaneul', 'how-to-choose-funeral-hall', 'mubinso-funeral-cost', 'family-funeral-small-procedure', 'bonganddang-vs-sumokjang'];
+export function renderHomeLinks(all) {
+  const li = (p) => `<li><a href="/guide/${p.slug}">${esc(p.title)}</a></li>`;
+  const key = HOME_KEY_SLUGS.map((s) => all.find((p) => p.slug === s)).filter(Boolean);
+  const rest = all.filter((p) => !HOME_KEY_SLUGS.includes(p.slug));
+  return `<!-- ECL_GUIDE_LINKS -->
+<div id="ecl-guide-links" role="navigation" aria-label="장례·요양 가이드 글 목록"><h3>많이 찾는 장례·요양 가이드</h3><ul>
+${key.map(li).join('\n')}
+</ul><details><summary>다른 글 ${rest.length}편 모두 보기</summary><ul>
+${rest.map(li).join('\n')}
+</ul></details></div>
+<!-- /ECL_GUIDE_LINKS -->`;
+}
+
+/** index.html 과 index.src.html 의 표시 구간만 바꾼다 */
+function updateHome(all) {
+  const block = renderHomeLinks(all);
+  for (const f of ['index.html', 'index.src.html']) {
+    const file = path.join(ROOT, f);
+    if (!fs.existsSync(file)) continue;
+    const html = fs.readFileSync(file, 'utf8');
+    const next = html.replace(/<!-- ECL_GUIDE_LINKS -->[\s\S]*?<!-- \/ECL_GUIDE_LINKS -->/, () => block);
+    if (next !== html) fs.writeFileSync(file, next);
+  }
+}
+
 export function renderAll() {
   const all = loadPosts();
   fs.mkdirSync(OUT_DIR, { recursive: true });
@@ -730,9 +757,13 @@ export function renderAll() {
   const related = relatedMap(all);
   for (const p of all) fs.writeFileSync(path.join(OUT_DIR, `${p.slug}.html`), renderPost(p, all, related));
   fs.writeFileSync(path.join(OUT_DIR, 'index.html'), renderIndex(all));
+  // /guide 가 http://…/guide/ 로 돌아가지 않도록 같은 내용을 guide.html 로도 둔다 (canonical 은 /guide)
+  fs.writeFileSync(path.join(ROOT, 'guide.html'), renderIndex(all));
+  updateHome(all);
   fs.writeFileSync(path.join(OUT_DIR, 'rss.xml'), renderRss(all));
   fs.mkdirSync(path.join(ROOT, 'jangji'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'jangji', 'index.html'), renderJangji(all));
+  fs.writeFileSync(path.join(ROOT, 'jangji.html'), renderJangji(all));
   // 홈페이지 메인에 보여줄 최신 글 목록
   fs.writeFileSync(
     path.join(OUT_DIR, 'latest.json'),

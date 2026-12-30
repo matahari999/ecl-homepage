@@ -26,7 +26,7 @@ const Footer = () => {
               <li><a href="https://pjkfcc.co.kr" target="_blank" rel="noopener noreferrer" style={{ color: '#64748b', textDecoration: 'none', fontSize: '0.95rem', fontWeight: 600 }} className="hover:text-blue-500 transition-colors">파주중앙 MG새마을금고</a></li>
               <li><a href="https://goyangnuri.co.kr" target="_blank" rel="noopener noreferrer" style={{ color: '#64748b', textDecoration: 'none', fontSize: '0.95rem', fontWeight: 600 }} className="hover:text-blue-500 transition-colors">고양누리 MG새마을금고</a></li>
               <li><a href="https://songpo.nonghyup.com" target="_blank" rel="noopener noreferrer" style={{ color: '#64748b', textDecoration: 'none', fontSize: '0.95rem', fontWeight: 600 }} className="hover:text-blue-500 transition-colors">송포농협</a></li>
-              <li><a href="https://gyea.kr/wp/" target="_blank" rel="noopener noreferrer" style={{ color: '#64748b', textDecoration: 'none', fontSize: '0.95rem', fontWeight: 600 }} className="hover:text-blue-500 transition-colors">국제청년연합회 (GYEA)</a></li>
+              
             </ul>
           </div>
 

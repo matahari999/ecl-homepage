@@ -105,6 +105,14 @@ async function main() {
         });
       });
 
+      await page.evaluate(() => {
+        const seen = new Set();
+        [...document.querySelectorAll('head meta[name], head meta[property]')].reverse().forEach((element) => {
+          const key = element.getAttribute('name') || element.getAttribute('property');
+          if (seen.has(key)) element.remove(); else seen.add(key);
+        });
+      });
+
       const html = (await page.content()).replace(/[ \t]+$/gm, '');
       const outPath = path.join(distDir, outFile);
       fs.mkdirSync(path.dirname(outPath), { recursive: true });

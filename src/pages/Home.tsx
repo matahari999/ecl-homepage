@@ -115,12 +115,12 @@ const Home = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full grid lg:grid-cols-2 gap-12 items-center relative z-10">
           <div className="animate-fade-up">
             <h1 className="text-4xl md:text-5xl lg:text-7xl font-black mb-8 leading-[1.1] text-white">
-              종합 케어 서비스<br />
+              고양·파주·일산<br />후불제상조<br />
               <span className="text-blue-500">이음케어라이프</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-400 mb-12 leading-relaxed max-w-xl">
               어르신의 삶과 가족의 마음을 이어주는<br />
-              후불제상조 · 요양병원 · 방문요양 서비스 전문 상담
+              새마을금고·송포농협 MOU 후불제상조 (구 새마을상조)
             </p>
             
             <div className="flex flex-wrap gap-4 mb-16">

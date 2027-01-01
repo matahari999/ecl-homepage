@@ -270,7 +270,7 @@ ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j).repl
 </head>
 <body>
 <header class="hd"><div class="hd-in">
-  <a class="logo" href="/"><i><img src="/logo.png" alt=""></i><span><b>${esc(S.brand)}</b><small>후불제상조 · 요양병원 · 방문요양</small></span></a>
+  <a class="logo" href="/"><i><img src="/logo.png" alt="이음케어라이프 로고"></i><span><b>${esc(S.brand)}</b><small>후불제상조 · 요양병원 · 방문요양</small></span></a>
   <nav class="nav">
     <a class="q" href="${S.quoteUrl}">💰 견적서</a>
     <a class="hide-m" href="/services">서비스</a>
@@ -293,7 +293,7 @@ ${body}
 
 function card(p) {
   const th = p.cover && safeImg(p.cover.src);
-  return `<a class="card" href="${S.guidePath}/${p.slug}">${th ? `<img class="thumb" src="${th}" alt="" loading="lazy">` : ''}<span class="tag${p.category === '업계 소식' ? ' news' : ''}">${esc(p.category || '가이드')}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><time datetime="${p.publishedAt}">${fmtDate(p.publishedAt)}</time></a>`;
+  return `<a class="card" href="${S.guidePath}/${p.slug}">${th ? `<img class="thumb" src="${th}" alt="${esc(p.title)}" loading="lazy">` : ''}<span class="tag${p.category === '업계 소식' ? ' news' : ''}">${esc(p.category || '가이드')}</span><h3>${esc(p.title)}</h3><p>${esc(p.description)}</p><time datetime="${p.publishedAt}">${fmtDate(p.publishedAt)}</time></a>`;
 }
 
 // 공유 미리보기용 PNG (og.mjs가 만든 og.png) 주소

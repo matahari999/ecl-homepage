@@ -28,6 +28,12 @@ const Services = () => {
         <p className="text-slate-600 text-center mb-12 max-w-2xl mx-auto">
           이음케어라이프의 주요 서비스와 MOU 협력 서비스를 안내해 드립니다.
         </p>
+        <ul className="flex flex-wrap justify-center gap-4 mb-10">
+          <li><a className="text-blue-700 underline" href="/mou_ieum_ilsan.html">일산 새마을금고 상조 — 일산새마을금고 MOU</a></li>
+          <li><a className="text-blue-700 underline" href="/mou_goyang_nuri.html">고양 새마을금고 상조 — 고양누리새마을금고 MOU</a></li>
+          <li><a className="text-blue-700 underline" href="/mou_paju_jungang.html">파주 새마을금고 상조 — 파주중앙새마을금고 MOU</a></li>
+          <li><a className="text-blue-700 underline" href="/mou_songpo_nonghyup_3.html">일산 송포농협 상조 — 송포농협 MOU</a></li>
+        </ul>
 
         <div className="space-y-12">
           {/* Service 1: 후불제 상조 */}
